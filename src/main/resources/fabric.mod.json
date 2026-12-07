@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "portalorb",
+  "version": "${version}",
+  "name": "Portal Orb",
+  "description": "Bola kecil seperti snowball yang membuka portal teleport berpasangan.",
+  "authors": ["Kamu"],
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.portalorb.PortalOrbMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

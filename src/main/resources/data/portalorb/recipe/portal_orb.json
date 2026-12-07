@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ "minecraft:ender_pearl", "minecraft:amethyst_shard", "minecraft:snowball" ],
+  "result": { "id": "portalorb:portal_orb", "count": 1 }
+}
